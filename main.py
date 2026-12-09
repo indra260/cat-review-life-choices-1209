@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Write the cat's one-line review of its human's life choices.
 
-Deterministic, standard library only. The winning line was chosen by the
-internal duel recorded in DUEL.md.
+Deterministic, standard library only. The line was chosen by the
+internal duel recorded in DUEL.md, where it had to beat the previous
+entry by a clear margin before replacing it.
 """
 
 from pathlib import Path
 
 LINE = (
-    "Your promotion bought better tuna and less of you. "
-    "Financially, I accept. Emotionally, I've taken your pillow."
+    "You chose the promotion, the flat with no sunbeam, and the man "
+    "who calls me 'it.' I've forgiven the promotion."
 )
 
 OUTPUT = Path("/output/entry.txt")
